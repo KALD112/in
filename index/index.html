@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en"><!-- Primary Meta Tags -->
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="title" content="GTA Online XP Calculator">
+    <meta name="theme-color" content="#2d6eb9">
+    <meta name="description"
+        content="Useful tool to calculate the XP necessary between two levels in GTA Online for Reputations Points (RP), Arena Points (AP) and LS Car Meet Reputation">
+    <meta name="keywords" content="GTA, GTAO, Online, RP, AP, LS Car Meet">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gtaoxp.github.io">
+    <meta property="og:title" content="Try it now!">
+    <meta property="og:description"
+        content="Useful tool to calculate the XP necessary between two levels in GTA Online for Reputations Points (RP), Arena Points (AP) and LS Car Meet Reputation">
+    <meta property="og:image" content="https://gtaoxp.github.io/assets/RP.png">
+    <meta property="og:site_name" content="GTA Online XP Calculator">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://gtaoxp.github.io">
+    <meta property="twitter:creator" content="@MatreGEEK2">
+    <meta property="twitter:site" content="@MatreGEEK2">
+    <meta property="twitter:title" content="GTA Online XP Calculator">
+    <meta property="twitter:description"
+        content="Useful tool to calculate the XP necessary between two levels in GTA Online for Reputations Points (RP), Arena Points (AP) and LS Car Meet Reputation">
+    <meta property="twitter:image" content="https://gtaoxp.github.io/assets/RP.png">
+
+    <!-- Google tag (gtag.js) -->
+    <script async="" src="./GTA Online - XP Calculator_files/js"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-60NF2LCS54');
+    </script>
+    <script async="" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9608236753665080"
+        crossorigin="anonymous"></script>
+
+
+
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./GTA Online - XP Calculator_files/main.css">
+    <link rel="stylesheet" href="./GTA Online - XP Calculator_files/css2">
+    <link rel="icon" href="https://gtaoxp.github.io/assets/RP.png">
+    <link rel="page icon" href="https://gtaoxp.github.io/assets/RP.png">
+    <title>GTA Online - XP Calculator</title>
+    <script>(() => { const a = [{ w: 728, h: 90 }, { w: 300, h: 250 }, { w: 336, h: 280 }, { w: 300, h: 600 }, { w: 320, h: 50 }], b = c => a.some(d => c.naturalWidth == d.w && c.naturalHeight == d.h), e = () => document.querySelectorAll('img').forEach(c => c.complete ? b(c) && c.remove() : c.onload = () => b(c) && c.remove()); new MutationObserver(e).observe(document.body, { childList: !0, subtree: !0 }), e() })();</script>
+</head>
+
+<body>
+    <div class="container" onload="">
+        <img id="lumicon" src="./GTA Online - XP Calculator_files/lumicon.png" onclick="setLuminosity()">
+        <h1>GTA Online XP Calculator</h1>
+
+        <div>
+            <label for="select_type">Enter a level:</label>
+            <select id="select_type" onchange="calculateSingleLevel(), calculateBetweenLevels()">
+                <option value="RP">RP (Reputation Points)</option>
+                <option value="AP">AP (Arena Points)</option>
+                <option value="LSCM-RP">LSCM-RP (LS Car Meet Reputation Points)</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="singleLevel">Enter a level:</label>
+            <input type="text" inputmode="numeric" id="singleLevel" placeholder="Level"
+                oninput="formatAndCalculateSingle(this)">
+            <button onclick="calculateSingleLevel()">Calculate XP</button>
+            <p id="singleResult">Invalid level or data not available.</p>
+        </div>
+
+        <div>
+            <label for="level1">Enter Level 1:</label>
+            <input type="text" inputmode="numeric" id="level1" placeholder="Level 1"
+                oninput="formatAndCalculateBetween(this)">
+            <label for="level2">Enter Level 2:</label>
+            <input type="text" inputmode="numeric" id="level2" placeholder="Level 2"
+                oninput="formatAndCalculateBetween(this)">
+            <button onclick="calculateBetweenLevels()">Calculate XP Between Levels</button>
+            <p id="betweenLevelsResult"></p>
+        </div>
+    </div>
+
+    <script src="./GTA Online - XP Calculator_files/levels.js.تنزيل"></script>
+    <script src="./GTA Online - XP Calculator_files/main.js.تنزيل"></script>
+
+
+
+</body>
+
+</html>
